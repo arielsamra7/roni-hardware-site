@@ -1,0 +1,49 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="720" rx="32" fill="url(#bg)"/>
+  <rect x="40" y="40" width="880" height="640" rx="24" fill="#0F2847" fill-opacity="0.22" stroke="#D7E6F8" stroke-opacity="0.6"/>
+
+  <g opacity="0.85">
+    <rect x="110" y="160" width="740" height="22" rx="8" fill="#D8E9FB"/>
+    <rect x="110" y="306" width="740" height="22" rx="8" fill="#D8E9FB"/>
+    <rect x="110" y="452" width="740" height="22" rx="8" fill="#D8E9FB"/>
+  </g>
+
+  <g>
+    <rect x="136" y="104" width="70" height="56" rx="10" fill="#2A5587"/>
+    <rect x="228" y="104" width="56" height="56" rx="10" fill="#F68B1F"/>
+    <rect x="306" y="104" width="88" height="56" rx="10" fill="#446C9A"/>
+    <rect x="418" y="104" width="62" height="56" rx="10" fill="#2A5587"/>
+    <rect x="504" y="104" width="78" height="56" rx="10" fill="#F68B1F"/>
+    <rect x="606" y="104" width="66" height="56" rx="10" fill="#446C9A"/>
+    <rect x="696" y="104" width="102" height="56" rx="10" fill="#2A5587"/>
+
+    <rect x="136" y="250" width="92" height="56" rx="10" fill="#446C9A"/>
+    <rect x="252" y="250" width="52" height="56" rx="10" fill="#2A5587"/>
+    <rect x="326" y="250" width="84" height="56" rx="10" fill="#F68B1F"/>
+    <rect x="434" y="250" width="68" height="56" rx="10" fill="#446C9A"/>
+    <rect x="526" y="250" width="100" height="56" rx="10" fill="#2A5587"/>
+    <rect x="650" y="250" width="60" height="56" rx="10" fill="#F68B1F"/>
+    <rect x="734" y="250" width="64" height="56" rx="10" fill="#446C9A"/>
+
+    <rect x="136" y="396" width="74" height="56" rx="10" fill="#2A5587"/>
+    <rect x="234" y="396" width="62" height="56" rx="10" fill="#F68B1F"/>
+    <rect x="320" y="396" width="78" height="56" rx="10" fill="#446C9A"/>
+    <rect x="422" y="396" width="82" height="56" rx="10" fill="#2A5587"/>
+    <rect x="528" y="396" width="66" height="56" rx="10" fill="#F68B1F"/>
+    <rect x="618" y="396" width="90" height="56" rx="10" fill="#446C9A"/>
+    <rect x="732" y="396" width="66" height="56" rx="10" fill="#2A5587"/>
+  </g>
+
+  <g opacity="0.7">
+    <path d="M96 600H864" stroke="#D8E9FB" stroke-width="3" stroke-linecap="round"/>
+    <path d="M120 560L160 520L190 548L230 508L270 540L322 486" stroke="#F68B1F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="322" cy="486" r="7" fill="#F68B1F"/>
+  </g>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#CDE2F9"/>
+    </linearGradient>
+  </defs>
+</svg>

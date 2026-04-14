@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800 antialiased;
+  background-image: radial-gradient(
+    circle at 8% 5%,
+    rgba(20, 58, 102, 0.08) 0,
+    transparent 38%
+  );
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.glass-card {
+  @apply rounded-2xl border border-blue-100/80 bg-gradient-to-b from-white to-blue-50/50 shadow-[0_20px_45px_-30px_rgba(15,23,42,0.45)] backdrop-blur;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.7s ease-out both;
+}
+
+.technical-blueprint {
+  background-image:
+    linear-gradient(to right, rgba(20, 58, 102, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 58, 102, 0.12) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.section-divider {
+  @apply relative;
+}
+
+.section-divider::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(92vw, 1040px);
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(20, 58, 102, 0),
+    rgba(20, 58, 102, 0.18),
+    rgba(20, 58, 102, 0)
+  );
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
